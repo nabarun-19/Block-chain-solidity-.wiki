@@ -1,0 +1,5 @@
+Welcome to the Block-chain-solidity- wiki!
+
+  
+Hello My name  is Nabarun Sarkar an aspiring Block chain devloper .  I Create this wiki for creating a track for Block chain journey .
+TODAY 5.2.24 i completed my solidity course . Let us see what will happen?  First project will be making an A non-fungible token (NFT) is a unique digital identifier and is used to certify ownership and authenticity. It cannot be copied, substituted, or subdivided.[[1]](https://en.wikipedia.org/wiki/Non-fungible_token#cite_note-1) The ownership of an NFT is recorded in the blockchain and can be transferred by the owner, allowing NFTs to be sold and traded. NFTs can be created by anybody and require few or no coding skills to create. NFTs typically contain references to [digital files](https://en.wikipedia.org/wiki/Digital_file) such as artworks, photos, videos, and audio. Because NFTs are uniquely identifiable, they differ from [cryptocurrencies](https://en.wikipedia.org/wiki/Cryptocurrencies), which are [fungible](https://en.wikipedia.org/wiki/Fungibility).
